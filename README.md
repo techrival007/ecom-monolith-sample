@@ -178,9 +178,11 @@ after downloading/cloning the repository code follow below steps:
 * (for both linux and windows)
 1) Move in backend folder through terminal and run following commands,
 
-`python3 -m venv env` (for windows --> `python -m venv env`) 
+`pipx install uv`
 
-`source env/bin/activate` (for windows --> `env\scripts\activate`)
+`uv venv`
+
+`source .venv/bin/activate`
 
 `pip install -r requirements.txt` (same for both)
 
@@ -189,6 +191,13 @@ after downloading/cloning the repository code follow below steps:
 ### Frontend
 * (for both linux and windows)
 2) Move in frontend folder through terminal and run follwing commands
+
+
+`pipx install uv`
+
+`uv venv`
+
+`source .venv/bin/activate`
 
 `npm i`
 
